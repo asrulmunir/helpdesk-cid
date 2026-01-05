@@ -326,7 +326,7 @@ function updateField(name: string, value: string, callback = () => {}) {
 }
 
 const breadcrumbs = computed(() => {
-  let items = [{ label: __("Tickets"), route: { name: "TicketsAgent" } }];
+  let items = [{ label: __("Requests"), route: { name: "TicketsAgent" } }];
   items.push({
     label: ticket.data?.subject,
     route: { name: "TicketAgent" },

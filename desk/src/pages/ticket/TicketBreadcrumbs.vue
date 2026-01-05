@@ -4,7 +4,7 @@
       <Breadcrumbs
         :items="[
           {
-            label: 'Tickets',
+            label: 'Requests',
             route: {
               name: parent,
             },

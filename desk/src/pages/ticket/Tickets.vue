@@ -3,7 +3,7 @@
     <LayoutHeader>
       <template #left-header>
         <ViewBreadcrumbs
-          :label="__('Tickets')"
+          :label="__('Requests')"
           :route-name="isCustomerPortal ? 'TicketsCustomer' : 'TicketsAgent'"
           :options="dropdownOptions"
           :dropdown-actions="viewActions"
@@ -151,7 +151,7 @@ const options = {
   showSelectBanner: true,
   selectBannerActions,
   emptyState: {
-    title: __("No Tickets Found"),
+    title: __("No Requests Found"),
     icon: h(TicketIcon, {
       class: "h-10 w-10",
     }),
@@ -571,7 +571,7 @@ onUnmounted(() => {
 
 usePageMeta(() => {
   return {
-    title: __("Tickets"),
+    title: __("Requests"),
   };
 });
 </script>

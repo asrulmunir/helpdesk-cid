@@ -277,13 +277,13 @@ function sanitize(html: string) {
 const breadcrumbs = computed(() => {
   const items = [
     {
-      label: __("Tickets"),
+      label: __("Requests"),
       route: {
         name: isCustomerPortal.value ? "TicketsCustomer" : "TicketsAgent",
       },
     },
     {
-      label: __("New Ticket"),
+      label: __("New Request"),
       route: {
         name: "TicketNew",
       },
@@ -293,7 +293,7 @@ const breadcrumbs = computed(() => {
 });
 
 usePageMeta(() => ({
-  title: __("New Ticket"),
+  title: __("New Request"),
 }));
 
 onMounted(() => {

@@ -8,12 +8,12 @@ import { __ } from "@/translation";
 
 export const agentPortalSidebarOptions = [
   {
-    label: __("Tickets"),
+    label: __("Requests"),
     icon: LucideTicket,
     to: "TicketsAgent",
   },
   {
-    label: __("Knowledge Base"),
+    label: __("Resource Library"),
     icon: LucideBookOpen,
     to: "AgentKnowledgeBase",
   },
@@ -23,12 +23,12 @@ export const agentPortalSidebarOptions = [
     to: "CannedResponses",
   },
   {
-    label: __("Customers"),
+    label: __("Faculties"),
     icon: OrganizationsIcon,
     to: "CustomerList",
   },
   {
-    label: __("Contacts"),
+    label: __("Faculty Members"),
     icon: LucideContact2,
     to: "ContactList",
   },
@@ -41,12 +41,12 @@ export const agentPortalSidebarOptions = [
 
 export const customerPortalSidebarOptions = [
   {
-    label: __("Tickets"),
+    label: __("Requests"),
     icon: LucideTicket,
     to: "TicketsCustomer",
   },
   {
-    label: __("Knowledge Base"),
+    label: __("Resource Library"),
     icon: LucideBookOpen,
     to: "CustomerKnowledgeBase",
   },
